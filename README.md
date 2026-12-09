@@ -5,7 +5,8 @@
 To develop a Django application to store and retrieve data from Movies Database using Object Relational Mapping(ORM).
 
 ## ENTITY RELATIONSHIP DIAGRAM
-![alt text](<ER DIAGRAM.jpg>)
+<img width="1051" height="560" alt="image" src="https://github.com/user-attachments/assets/36cfb176-7c6c-4c45-b179-eff3c8cc5d8d" />
+
 
 ## DESIGN STEPS
 
@@ -46,7 +47,7 @@ class MovieAdmin(admin.ModelAdmin):
 
 
 ## OUTPUT
-![Admin Page](image-1.png)
+![Uploading image.png…]()
 
 
 ## RESULT
